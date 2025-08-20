@@ -1,0 +1,251 @@
+%PDF-1.4
+1 0 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+>>
+endobj
+
+2 0 obj
+<<
+/Type /Pages
+/Kids [3 0 R]
+/Count 1
+>>
+endobj
+
+3 0 obj
+<<
+/Type /Page
+/Parent 2 0 R
+/MediaBox [0 0 595 842]
+/Contents 4 0 R
+/Resources <<
+/Font <<
+/F1 5 0 R
+/F2 6 0 R
+/F3 7 0 R
+>>
+>>
+>>
+endobj
+
+4 0 obj
+<<
+/Length 2800
+>>
+stream
+BT
+% Header avec logo et titre
+/F1 28 Tf
+0.85 0.52 0.10 rg
+80 780 Td
+(EatDRC) Tj
+
+/F2 14 Tf
+0 0 0 rg
+0 -25 Td
+(Restaurant Authentique Congolais) Tj
+
+% Ligne de séparation
+ET
+0.85 0.52 0.10 RG
+2 w
+80 740 435 0 re
+S
+
+BT
+% Section Entrées
+/F1 18 Tf
+0.85 0.52 0.10 rg
+80 700 Td
+(ENTREES) Tj
+
+/F2 12 Tf
+0 0 0 rg
+0 -30 Td
+(Samosas) Tj
+400 0 Td
+0.85 0.52 0.10 rg
+(1.500fc) Tj
+-400 -15 Td
+0 0 0 rg
+/F3 10 Tf
+(Un samosa croustillant de la RDC, garni d'une farce epicee) Tj
+0 -10 Td
+(et savoureuse qui revele toute la richesse des saveurs locales.) Tj
+
+0 -25 Td
+/F2 12 Tf
+(Beignets) Tj
+400 0 Td
+0.85 0.52 0.10 rg
+(700fc) Tj
+-400 -15 Td
+0 0 0 rg
+/F3 10 Tf
+(Beignets dores et moelleux, au gout simple et irresistible) Tj
+0 -10 Td
+(qui rappelle la convivialite congolaise.) Tj
+
+0 -25 Td
+/F2 12 Tf
+(Chips de Plantain) Tj
+400 0 Td
+0.85 0.52 0.10 rg
+(2.000fc) Tj
+-400 -15 Td
+0 0 0 rg
+/F3 10 Tf
+(Chips de plantain croquantes et legerement sucrees,) Tj
+0 -10 Td
+(un incontournable des saveurs congolaises.) Tj
+
+% Section Plats Principaux
+0 -40 Td
+/F1 18 Tf
+0.85 0.52 0.10 rg
+(PLATS PRINCIPAUX) Tj
+
+0 -30 Td
+/F2 12 Tf
+0 0 0 rg
+(Plat de Fumbwa) Tj
+400 0 Td
+0.85 0.52 0.10 rg
+(28.000fc) Tj
+-400 -15 Td
+0 0 0 rg
+/F3 10 Tf
+(Fumbwa tendre et parfume, mijote aux arachides) Tj
+0 -10 Td
+(pour un gout authentiquement congolais.) Tj
+
+0 -25 Td
+/F2 12 Tf
+(Liboke ya Mbika) Tj
+400 0 Td
+0.85 0.52 0.10 rg
+(25.000fc) Tj
+-400 -15 Td
+0 0 0 rg
+/F3 10 Tf
+(Liboke ya mbika, un mets traditionnel congolais ou les graines) Tj
+0 -10 Td
+(de courge sont subtilement mijotees et enveloppees dans des) Tj
+0 -10 Td
+(feuilles pour reveler des saveurs riches et profondes.) Tj
+
+0 -30 Td
+/F2 12 Tf
+(Pondu Safu) Tj
+400 0 Td
+0.85 0.52 0.10 rg
+(35.000fc) Tj
+-400 -15 Td
+0 0 0 rg
+/F3 10 Tf
+(Pondu au safou, un plat congolais emblematique ou les feuilles) Tj
+0 -10 Td
+(de manioc s'allient a la douceur acidulee du safou) Tj
+0 -10 Td
+(pour une saveur unique et reconfortante.) Tj
+
+% Section Desserts
+0 -40 Td
+/F1 18 Tf
+0.85 0.52 0.10 rg
+(DESSERTS) Tj
+
+0 -30 Td
+/F2 12 Tf
+0 0 0 rg
+(Petits Gateaux) Tj
+400 0 Td
+0.85 0.52 0.10 rg
+(5.000fc) Tj
+-400 -15 Td
+0 0 0 rg
+/F3 10 Tf
+(Petits gateaux moelleux et delicatement sucres,) Tj
+0 -10 Td
+(parfaits pour une touche gourmande et conviviale.) Tj
+
+0 -25 Td
+/F2 12 Tf
+(Gateaux au Chocolat) Tj
+400 0 Td
+0.85 0.52 0.10 rg
+(10.000fc) Tj
+-400 -15 Td
+0 0 0 rg
+/F3 10 Tf
+(Gateau au chocolat fondant et riche en saveur,) Tj
+0 -10 Td
+(une douceur irresistible pour les amateurs de gourmandise.) Tj
+
+0 -25 Td
+/F2 12 Tf
+(Creme Glace) Tj
+400 0 Td
+0.85 0.52 0.10 rg
+(15.000fc) Tj
+-400 -15 Td
+0 0 0 rg
+/F3 10 Tf
+(Creme glacee onctueuse et rafraichissante,) Tj
+0 -10 Td
+(ideale pour une pause gourmande pleine de douceur.) Tj
+
+% Footer
+0 -50 Td
+/F3 8 Tf
+0.5 0.5 0.5 rg
+(www.eatdrc.cd | Tel: +243 123 456 789 | Kinshasa, RD Congo) Tj
+
+ET
+endstream
+endobj
+
+5 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/BaseFont /Helvetica-Bold
+>>
+endobj
+
+6 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/BaseFont /Helvetica
+>>
+endobj
+
+7 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/BaseFont /Helvetica-Oblique
+>>
+endobj
+
+xref
+0 8
+0000000000 65535 f 
+0000000010 00000 n 
+0000000053 00000 n 
+0000000125 00000 n 
+0000000279 00000 n 
+0000003131 00000 n 
+0000003198 00000 n 
+0000003260 00000 n 
+trailer
+<<
+/Size 8
+/Root 1 0 R
+>>
+startxref
+3328
+%%EOF
